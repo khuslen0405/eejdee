@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ээждээ 3-р сарын 8 💐</title>
+
+<style>
+
+/* ---------------- BODY BACKGROUND ---------------- */
+
+body{
+margin:0;
+height:100vh;
+overflow:hidden;
+font-family: "Segoe UI", sans-serif;
+
+/* илүү realistic romantic gradient */
+
+background: linear-gradient(
+120deg,
+#ff1e4d,
+#ff4d6d,
+#ff758f,
+#ff8fa3,
+#ffb3c1,
+#ff4da6,
+#d63384,
+#a61e4d
+);
+
+background-size: 600% 600%;
+
+animation: gradientMove 18s ease infinite;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+
+/* ---------------- MESSAGE CARD ---------------- */
+
+.card{
+
+position:absolute;
+top:50%;
+left:50%;
+
+transform:translate(-50%,-50%);
+
+background:rgba(255,255,255,0.85);
+
+padding:40px 60px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 20px 60px rgba(0,0,0,0.2);
+
+backdrop-filter:blur(10px);
+
+animation:cardFloat 4s ease-in-out infinite;
+
+z-index:10;
+
+}
+
+@keyframes cardFloat{
+
+0%{transform:translate(-50%,-50%) translateY(0)}
+50%{transform:translate(-50%,-50%) translateY(-10px)}
+100%{transform:translate(-50%,-50%) translateY(0)}
+
+}
+
+.photo{
+width:180px;
+border-radius:20px;
+margin-top:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+animation:photoFloat 4s ease-in-out infinite;
+}
+
+@keyframes photoFloat{
+0%{transform:translateY(0)}
+50%{transform:translateY(-6px)}
+100%{transform:translateY(0)}
+}
+
+.card h1{
+
+font-size:36px;
+color:#ff4d6d;
+margin-bottom:10px;
+
+}
+
+.card p{
+
+font-size:18px;
+color:#444;
+line-height:1.6;
+
+}
+
+
+/* ---------------- TYPEWRITER TEXT ---------------- */
+
+.typewriter{
+
+overflow:hidden;
+white-space:nowrap;
+border-right:3px solid pink;
+animation:typing 5s steps(40,end),blink .7s infinite;
+
+}
+
+@keyframes typing{
+from{width:0}
+to{width:100%}
+}
+
+@keyframes blink{
+50%{border-color:transparent}
+}
+
+
+/* ---------------- SAKURA PETALS ---------------- */
+
+.petal{
+
+position:absolute;
+top:-20px;
+font-size:20px;
+pointer-events:none;
+
+animation:fall linear infinite;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-10vh) rotate(0deg);
+
+}
+
+100%{
+
+transform:translateY(110vh) rotate(360deg);
+
+}
+
+}
+
+
+/* ---------------- FLOATING HEARTS ---------------- */
+
+.heart{
+
+position:absolute;
+font-size:22px;
+color:#ff4d6d;
+pointer-events:none;
+
+animation:floatHeart linear infinite;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+
+20%{opacity:1;}
+
+100%{
+transform:translateY(-10vh);
+opacity:0;
+}
+
+}
+/* POLAROID FRAME */
+
+.photo-frame{
+position:relative;
+display:inline-block;
+padding:12px;
+background:white;
+border-radius:12px;
+box-shadow:0 15px 40px rgba(0,0,0,0.25);
+
+animation:frameGlow 4s ease-in-out infinite;
+}
+
+/* PHOTO */
+
+.photo{
+width:200px;
+border-radius:10px;
+display:block;
+}
+
+/* FRAME GLOW */
+
+@keyframes frameGlow{
+
+0%{box-shadow:0 15px 40px rgba(0,0,0,0.25)}
+
+50%{box-shadow:0 15px 40px rgba(255,100,150,0.7)}
+
+100%{box-shadow:0 15px 40px rgba(0,0,0,0.25)}
+
+}
+
+/* OVERLAY */
+
+.photo-overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+
+/* ---------------- SPARKLE STARS ---------------- */
+
+.sparkle{
+
+position:absolute;
+color:white;
+font-size:12px;
+pointer-events:none;
+
+animation:sparkleBlink 2s infinite;
+
+}
+
+@keyframes sparkleBlink{
+
+0%{opacity:0;transform:scale(0.5)}
+
+50%{opacity:1;transform:scale(1.2)}
+
+100%{opacity:0;transform:scale(0.5)}
+
+}
+/* POLAROID FRAME */
+
+.photo-frame{
+position:relative;
+display:inline-block;
+padding:12px;
+background:white;
+border-radius:12px;
+box-shadow:0 15px 40px rgba(0,0,0,0.25);
+
+animation:frameGlow 4s ease-in-out infinite;
+}
+
+/* PHOTO */
+
+.photo{
+width:200px;
+border-radius:10px;
+display:block;
+}
+
+/* FRAME GLOW */
+
+@keyframes frameGlow{
+
+0%{box-shadow:0 15px 40px rgba(0,0,0,0.25)}
+
+50%{box-shadow:0 15px 40px rgba(255,100,150,0.7)}
+
+100%{box-shadow:0 15px 40px rgba(0,0,0,0.25)}
+
+}
+
+/* OVERLAY */
+
+.photo-overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+@keyframes photoFall{
+
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:1;
+}
+
+100%{
+transform:translateY(-120px) rotate(360deg);
+opacity:0;
+}
+
+}
+
+/* ---------------- HEART EXPLOSION ---------------- */
+
+.explosion{
+
+position:absolute;
+font-size:20px;
+
+animation:explode 1s forwards;
+
+}
+
+@keyframes explode{
+
+0%{
+
+transform:scale(0);
+opacity:1;
+
+}
+
+100%{
+
+transform:scale(3) translateY(-40px);
+
+opacity:0;
+
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ---------------- MESSAGE CARD ---------------- -->
+
+<div class="card">
+
+<h1>💐 Хайрт Ээждээ</h1>
+
+<p class="typewriter">
+3-р сарын 8-ны баярын мэнд хүргэе 🌸
+</p>
+
+<p>
+Та бол миний амьдралын хамгийн үнэтэй хүн.  
+Үргэлж хайрлаж, дэмждэгт баярлалаа.  
+Тандаа хамгийн сайн сайхныг хүсье.Хайртай шүү 2 хүү нь. ❤️
+</p>
+<div class="photo-frame">
+
+<img src="eej.jpg" class="photo">
+
+<div class="photo-overlay"></div>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* ---------------- SAKURA GENERATOR ---------------- */
+
+function createPetal(){
+
+const petal=document.createElement("div");
+
+petal.classList.add("petal");
+
+petal.innerHTML="🌸";
+
+petal.style.left=Math.random()*100+"vw";
+
+petal.style.animationDuration=(6+Math.random()*6)+"s";
+
+petal.style.fontSize=(16+Math.random()*10)+"px";
+
+document.body.appendChild(petal);
+
+setTimeout(()=>petal.remove(),12000);
+
+}
+
+setInterval(createPetal,300);
+
+
+/* ---------------- HEART GENERATOR ---------------- */
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="💖";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+heart.style.fontSize=(18+Math.random()*10)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>heart.remove(),9000);
+
+}
+
+setInterval(createHeart,600);
+
+
+/* ---------------- SPARKLE GENERATOR ---------------- */
+
+function createSparkle(){
+
+const s=document.createElement("div");
+
+s.classList.add("sparkle");
+
+s.innerHTML="✨";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+s.style.fontSize=(8+Math.random()*10)+"px";
+
+document.body.appendChild(s);
+
+setTimeout(()=>s.remove(),2000);
+
+}
+
+setInterval(createSparkle,200);
+const overlay=document.querySelector(".photo-overlay")
+
+function photoEffect(){
+
+const el=document.createElement("div")
+
+const items=["💖","🌸"]
+
+el.innerHTML=items[Math.floor(Math.random()*items.length)]
+
+el.style.position="absolute"
+el.style.left=Math.random()*100+"%"
+el.style.top="100%"
+el.style.fontSize=(14+Math.random()*10)+"px"
+
+el.style.animation="photoFall 3s linear"
+
+overlay.appendChild(el)
+
+setTimeout(()=>el.remove(),3000)
+
+}
+
+setInterval(photoEffect,400)
+
+
+/* ---------------- HEART EXPLOSION CLICK ---------------- */
+
+document.addEventListener("click",function(e){
+
+for(let i=0;i<10;i++){
+
+const h=document.createElement("div");
+
+h.classList.add("explosion");
+
+h.innerHTML="💖";
+
+h.style.left=e.clientX+"px";
+
+h.style.top=e.clientY+"px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>h.remove(),1000);
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
